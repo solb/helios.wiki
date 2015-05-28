@@ -9,5 +9,6 @@ While a lot of standards (especially in the PC world) are sadly underdocumented,
 * [The 2013 Single UNIX Specification](http://pubs.opengroup.org/onlinepubs/9699919799)
 
 ## Particularly helpful wikis and pages
-The first one has the answers to almost everything, almost all the time.
+The first one has the answers to almost everything, almost all the time. The others are pages that have provided a useful supplement on certain topics that are ill-documented elsewhere.
 * [OSDev](http://wiki.osdev.org/Main_Page)
+* [Wikipedia's INT 13H page](http://en.wikipedia.org/wiki/INT_13H)
