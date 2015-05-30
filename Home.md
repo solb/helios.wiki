@@ -12,3 +12,4 @@ While a lot of standards (especially in the PC world) are sadly underdocumented,
 The first one has the answers to almost everything, almost all the time. The others are pages that have provided a useful supplement on certain topics that are ill-documented elsewhere.
 * [OSDev](http://wiki.osdev.org/Main_Page)
 * [Wikipedia's INT 13H page](http://en.wikipedia.org/wiki/INT_13H)
+* [Page on the A20 gate](http://www.win.tue.nl/~aeb/linux/kbd/A20.html)
